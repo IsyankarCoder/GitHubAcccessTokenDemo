@@ -1,5 +1,5 @@
 @GitHubRestApiDemo_HostAddress = https://localhost:7219
-@a=Github Personal Access Token'ýnýzý gir..Tmammý bebiþim :)
+@a=Github Personal Access Token'ýnýzý gir....
 GET {{GitHubRestApiDemo_HostAddress}}/weatherforecast/
 Accept: application/json
 
