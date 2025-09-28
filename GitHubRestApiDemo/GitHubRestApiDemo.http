@@ -1,0 +1,30 @@
+@GitHubRestApiDemo_HostAddress = https://localhost:7219
+@apiKey=Github Personal Access Token'ýnýzý gir..Tmammý bebiþim :)
+GET {{GitHubRestApiDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### 
+
+GET {{GitHubRestApiDemo_HostAddress}}/repository-with-nameclient?apiKey={{apiKey}}
+Content-Type: application/json
+Accept: application/json
+
+###
+
+GET {{GitHubRestApiDemo_HostAddress}}/repository-with-typeclient?apiKey={{apiKey}}
+Content-Type: application/json
+Accept: application/json
+
+###
+
+GET {{GitHubRestApiDemo_HostAddress}}/user-with-nameclient?apiKey={{apiKey}}
+Content-Type: application/json
+Accept: application/json 
+
+###
+
+GET {{GitHubRestApiDemo_HostAddress}}/user-with-typedclient?apiKey={{apiKey}}
+Content-Type: application/json
+Accept: application/json 
+
+###

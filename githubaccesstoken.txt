@@ -1,0 +1,3 @@
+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
+
+curl --request GET \ --url "https://api.github.com/user" \ --header "Authorization: Bearer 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" \ --header "X-GitHub-Api-Version: 2022-11-28"
